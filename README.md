@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ujjwal 
 
-<!--
-**UjjwalTyagi-hub/UjjwalTyagi-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech Computer Science student.
 
-Here are some ideas to get you started:
+Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- CS50P
+- Data Structures & Algorithms
+
+Goals
+
+- Build software projects
+- Master C++
+- Learn AI and CUDA
+- Earn an internship at a top technology company
+
+Currently Learning
+
+- Python
